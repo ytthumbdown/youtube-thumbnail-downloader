@@ -57,6 +57,8 @@ Examples of supported URL formats:
 
 ## Project Files
 
+- `ytthumbdown` – YouTube thumbnail downloader source code and file structure.
+- `README.md` – YouTube thumbnail downloader source code features, usage, and installation, etc.
 - `index.html` – HTML structure and interface.
 - `style.css` – Styling and responsive design.
 - `script.js` – JavaScript functionality for URL validation, thumbnail previews, resolution selection, and downloads.
