@@ -60,6 +60,7 @@ Examples of supported URL formats:
 - `index.html` – HTML structure and interface.
 - `style.css` – Styling and responsive design.
 - `script.js` – JavaScript functionality for URL validation, thumbnail previews, resolution selection, and downloads.
+- 'LICENSE.txt' – MIT License for using the YouTube thumbnail downloader code on your websites.
 
 ## Technologies Used
 
