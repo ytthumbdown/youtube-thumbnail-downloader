@@ -7,7 +7,7 @@
 
 ## About
 
-YTThumbDown makes it easy to retrieve and save publicly available YouTube thumbnail images. Simply paste a YouTube video or Shorts URL, choose an available thumbnail resolution, preview the image, and download it.
+YTThumbDown makes it easy to retrieve and save publicly available YouTube thumbnail images. Paste a YouTube video or Shorts URL, choose an available thumbnail resolution, preview the image, and download it.
 
 No account, registration, login, or payment is required.
 
