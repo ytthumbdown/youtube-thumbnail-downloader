@@ -3,4 +3,5 @@ youtube-thumbnail-downloader/
 ├── index.html       # Main HTML file
 ├── style.css        # Tool styling
 ├── script.js        # Tool JavaScript (without bookmarklet code)
+├── LICENSE.txt      # MIT LICENSE for the tool code
 ├── README.md        # Project description and instructions
