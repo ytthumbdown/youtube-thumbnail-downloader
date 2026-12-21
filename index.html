@@ -1,0 +1,70 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<div class="container">
+
+    <div class="tool-container">
+        <header>
+            <div class="logo">
+                <img src="https://ytthumbdown.com/wp-content/uploads/youtube-thumbnail-downloader-icon-512-x-512.png" alt="YouTube Thumbnail Downloader">
+            </div>
+          
+          <h1 class="header-main-title">
+        YouTube Thumbnail Downloader
+    </h1>
+
+    <p class="header-sub-title">
+        Download YouTube thumbnails from HD (1280 × 720) to low (120 × 90) resolution. Paste the YouTube video link, then click any View HD-to-Low button to instantly open the thumbnail preview. Then click the download icon to direct download.
+    </p>
+          
+        </header>
+
+        <div class="input-section">
+            <input type="text" id="youtube-link" placeholder="Paste your YouTube link here">
+          
+         
+        </div>
+
+        
+<div class="resolutions">
+    <button data-res="maxresdefault" title="Instantly preview HD thumbnail">View HD (Recommended)</button>
+    <button data-res="sddefault" title="Instantly preview SD thumbnail">View SD</button>
+    <button data-res="hqdefault" title="Instantly preview HQ thumbnail">View HQ</button>
+    <button data-res="mqdefault" title="Instantly preview MQ thumbnail">View MQ</button>
+    <button data-res="default" title="Instantly preview Low thumbnail">View Low</button>
+</div>
+
+      
+      
+       <div class="supported-inputs">
+
+        Supports YouTube video URLs, Shorts and youtu.be links
+
+    </div>
+
+        <div class="output">
+           <div class="thumbnail-badge" id="thumbnail-badge"></div>
+           <div id="thumbnail-loading" role="status" aria-label="Loading thumbnail"></div>
+           <div id="thumbnail-unavailable" role="alert"></div>
+          
+            <div class="download-icon" id="download-icon" title="Download">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M12 16l4-4h-3V4h-2v8H8l4 4zm-6 4h12v2H6v-2z"/>
+                </svg>
+            </div>
+
+            <img id="thumbnail-preview" src="" alt="Thumbnail Preview">
+        </div>
+      <div class="thumbnail-lightbox" id="thumbnail-lightbox">
+
+    <div class="thumbnail-lightbox-close" id="thumbnail-lightbox-close">
+        &times;
+    </div>
+
+    <img id="lightbox-image" src="" alt="Thumbnail Preview">
+
+</div>
+      
+    </div>
+
+</div>
