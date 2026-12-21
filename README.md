@@ -1,7 +1,7 @@
 
-# YTThumbDown – YouTube Thumbnail Downloader
+# YouTube Thumbnail Downloader: Source Code of ytthumbdown.com
 
-**YTThumbDown** is a free online YouTube Thumbnail Downloader that lets you preview and download YouTube video thumbnails in HD and other available resolutions.
+This is the complete source code for ytthumbdown.com, a free YouTube thumbnail downloader. Paste a video, Shorts, or live stream link, and the tool reads the video ID and lists every thumbnail size YouTube stores for it, from HD (1280 x 720) down to low (120 x 90), each at its real pixel size. Pick one and save it as a JPG. No sign-up and no watermark. If a video has no HD file, you see that right away, so you never end up with a blurry copy. Read the code to see how it works, or run your own version.
 
 🌐 **Website:** https://ytthumbdown.com/
 
