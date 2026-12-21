@@ -33,7 +33,7 @@ No account, registration, login, or payment is required.
 | HD | `maxresdefault.jpg` |
 | SD | `sddefault.jpg` |
 | HQ | `hqdefault.jpg` |
-| Medium | `mqdefault.jpg` |
+| MQ | `mqdefault.jpg` |
 | Low | `default.jpg` |
 
 **Note:** Not every YouTube video provides all thumbnail resolutions. If a selected size is unavailable, try another resolution.
