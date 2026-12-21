@@ -92,4 +92,3 @@ Visit **[YTThumbDown – Free YouTube Thumbnail Downloader](https://ytthumbdown.
 For questions, feedback, or technical support:
 
 - Website: https://ytthumbdown.com/contact/
-- Email: ytthumbdown@gmail.com
